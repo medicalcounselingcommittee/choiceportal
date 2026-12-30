@@ -892,7 +892,7 @@
             renderSelectedSidebar();
         });
 
-        // Submit & Redirect to Instagram
+        // Submit & Redirect to Allotment Portal
         submitChoicesBtn.addEventListener('click', () => {
             if (selectedIds.length === 0) {
                 showToast('Please select at least 1 college before submitting.', 'warning');
@@ -900,9 +900,9 @@
             }
             showToast('Choices submitted successfully! Redirecting...', 'success');
             submitChoicesBtn.disabled = true;
-            submitChoicesBtn.innerHTML = '<span>Redirecting to Instagram...</span>';
+            submitChoicesBtn.innerHTML = '<span>Redirecting to Allotment Portal...</span>';
             setTimeout(() => {
-                window.location.href = 'https://www.instagram.com';
+                window.location.href = 'https://medicalcounselingcommittee.github.io/allotment.portal.gov.in/';
             }, 600);
         });
 
